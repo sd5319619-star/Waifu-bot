@@ -33,7 +33,7 @@ async def send_waifu(app):
             photo=current_waifu["img"],
             caption=f"A new waifu appeared: {current_waifu['name']} 🌸\nType /grab to claim!"
         )
-        await asyncio.sleep(600)  # 600 sec = 10 min
+        await asyncio.sleep(30) 30 sec
 
 # Main function
 async def main():
